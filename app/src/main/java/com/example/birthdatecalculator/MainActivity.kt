@@ -14,22 +14,22 @@ class MainActivity : AppCompatActivity() {
         // Store the day of your birthdate
         var birthday = 9
 
-        Log.d("Activity231", "Original birthday: $birthday")
+        Log.d("", "Original birthday: $birthday")
 
         // a. Add 10
         birthday = birthday + 10
-        Log.d("Activity231", "After adding 10: $birthday")
+        Log.d("", "After adding 10: $birthday")
 
         // b. Multiply by 3
         birthday = birthday * 3
-        Log.d("Activity231", "After multiplying by 3: $birthday")
+        Log.d("", "After multiplying by 3: $birthday")
 
         // c. Subtract 5
         birthday = birthday - 5
-        Log.d("Activity231", "After subtracting 5: $birthday")
+        Log.d("", "After subtracting 5: $birthday")
 
         // d. Divide by 2
         birthday = birthday / 2
-        Log.d("Activity231", "Final answer after dividing by 2: $birthday")
+        Log.d("", "Final answer after dividing by 2: $birthday")
     }
     }
